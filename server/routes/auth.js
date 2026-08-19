@@ -2,8 +2,6 @@ const express = require('express')
 const router = new express.Router()
 const passport = require('passport')
 
-// const authCheckMiddleware = require("../middleware/auth-check")
-
 router.get('/login', (req, res) => {
   res.json({ message: 'Request login' })
 })
